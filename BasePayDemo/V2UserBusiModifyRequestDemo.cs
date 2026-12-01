@@ -31,7 +31,7 @@ namespace BasePayDemo
             // 汇付ID
             request.setHuifuId("6666000104896342");
             // 签约人信息当电子回单配置开关为开通时必填;当用户升级LV3，并且开通 取现、余额支付、账户充值或者延迟支付任一功能时必填
-            // request.setSignUserInfo(get8c6a6015D7f242d280ea91037a895c04());
+            // request.setSignUserInfo(getAe6531f96a6645e8Af6dB3a05b60dd68());
 
             // 设置非必填字段
             Dictionary<string, object> extendInfoMap = getExtendInfos();
@@ -59,35 +59,35 @@ namespace BasePayDemo
             // 设置非必填字段
             Dictionary<string, object> extendInfoMap = new Dictionary<string, object>();
             // 结算信息配置列表
-            extendInfoMap.Add("settle_config_list", getDaf980ec9cfc4ebcAe42Ddfb4033c1fc());
+            extendInfoMap.Add("settle_config_list", get6a999c07770147b49d0a7ef747e283c1());
             // 结算卡信息
-            extendInfoMap.Add("card_info", get82dc748f3f914fa88c8eFa10e7333be1());
+            extendInfoMap.Add("card_info", get119d9d06793946e4A8035bedf7daa486());
             // 取现配置列表
-            extendInfoMap.Add("cash_config", get10017e7c0e0c4ac5957f346e7118b6db());
+            extendInfoMap.Add("cash_config", getC9ba697e1dab4fa891f6A519afd1ee8d());
             // 文件列表
-            extendInfoMap.Add("file_list", get185a9529004440da8e111d6b73578723());
+            extendInfoMap.Add("file_list", getDdc07dc4D89a4e329dc8A2352adf1675());
             // 延迟入账开关
             // extendInfoMap.Add("delay_flag", "");
             // 异步请求地址
             extendInfoMap.Add("async_return_url", "http://service.example.com/to/path");
             // 斗拱e账户功能配置
-            // extendInfoMap.Add("elec_acct_config", get11c6c5a7D6754800A70d0e63198dd890());
+            // extendInfoMap.Add("elec_acct_config", getF644554d248a4592B4b0C8cd27a43b68());
             // 电子回单配置
-            // extendInfoMap.Add("elec_receipt_config", get31ceb9266d294933Abe89c6d8c000329());
+            // extendInfoMap.Add("elec_receipt_config", get54a35ed7F541496fB7ebCaed888e8e1a());
             // 用户等级
             // extendInfoMap.Add("account_level", "");
             // 余额支付配置
-            // extendInfoMap.Add("balance_pay_config", get0c8dbe1d6c9342c1B2b9E22ead8d910c());
+            // extendInfoMap.Add("balance_pay_config", get1413798b04784b8aB1b6Fe496dcfe208());
             // 账户充值配置
-            // extendInfoMap.Add("account_recharge_config", get70c395d90e4a487cAf1b7b7edd7b7486());
+            // extendInfoMap.Add("account_recharge_config", get94d5c7306c9c46e4Ba1e4d95a1b3c212());
             // 延迟交易配置
-            // extendInfoMap.Add("delay_pay_config", get17249aefF9164ad08758Ff036082450b());
+            // extendInfoMap.Add("delay_pay_config", get6b7705f0Ccb5405eBfe53264b02514e2());
             // 协议信息实体
-            // extendInfoMap.Add("agreement_type", getBd4170cd74df4c37A78d0360d9cf5b62());
+            // extendInfoMap.Add("agreement_type", getE891594138ca4d899c7dC8fafad11f75());
             return extendInfoMap;
         }
 
-        private static string getDaf980ec9cfc4ebcAe42Ddfb4033c1fc() {
+        private static string get6a999c07770147b49d0a7ef747e283c1() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 开通状态
             obj.Add("settle_status", "1");
@@ -126,7 +126,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get82dc748f3f914fa88c8eFa10e7333be1() {
+        private static string get119d9d06793946e4A8035bedf7daa486() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 卡类型
             obj.Add("card_type", "0");
@@ -157,7 +157,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get10017e7c0e0c4ac5957f346e7118b6db() {
+        private static string getC9ba697e1dab4fa891f6A519afd1ee8d() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 开通状态
             obj.Add("switch_state", "1");
@@ -184,7 +184,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get185a9529004440da8e111d6b73578723() {
+        private static string getDdc07dc4D89a4e329dc8A2352adf1675() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             obj.Add("file_type", "F02");
@@ -197,7 +197,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get406ca00bB52148e19ff89aa18b2f8549() {
+        private static string get769e2e89F9c242e3Ac091c7d0ca84db3() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 银行所在省
             // obj.Add("prov_id", "test");
@@ -228,7 +228,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get11c6c5a7D6754800A70d0e63198dd890() {
+        private static string getF644554d248a4592B4b0C8cd27a43b68() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 电子账户开关
             // obj.Add("switch_state", "test");
@@ -243,7 +243,7 @@ namespace BasePayDemo
             // 电子账户开通状态
             // obj.Add("bank_status", "test");
             // 银行卡信息
-            // obj.Add("elec_card_list", get406ca00bB52148e19ff89aa18b2f8549());
+            // obj.Add("elec_card_list", get769e2e89F9c242e3Ac091c7d0ca84db3());
             // 银行信息
             // obj.Add("bank_message", "");
             // 中信签约短信流水号
@@ -253,14 +253,14 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get31ceb9266d294933Abe89c6d8c000329() {
+        private static string get54a35ed7F541496fB7ebCaed888e8e1a() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 电子回单开关
             // obj.Add("switch_state", "test");
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get8c6a6015D7f242d280ea91037a895c04() {
+        private static string getAe6531f96a6645e8Af6dB3a05b60dd68() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 签约人类型
             // obj.Add("type", "test");
@@ -273,7 +273,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get0c8dbe1d6c9342c1B2b9E22ead8d910c() {
+        private static string get1413798b04784b8aB1b6Fe496dcfe208() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 手续费(%)
             // obj.Add("fee_rate", "test");
@@ -290,7 +290,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get70c395d90e4a487cAf1b7b7edd7b7486() {
+        private static string get94d5c7306c9c46e4Ba1e4d95a1b3c212() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 手续费(%)
             // obj.Add("fee_rate", "test");
@@ -305,14 +305,14 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get17249aefF9164ad08758Ff036082450b() {
+        private static string get6b7705f0Ccb5405eBfe53264b02514e2() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 开通状态
             // obj.Add("switch_state", "test");
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getBd4170cd74df4c37A78d0360d9cf5b62() {
+        private static string getE891594138ca4d899c7dC8fafad11f75() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 协议类型
             // obj.Add("agreement_type", "test");

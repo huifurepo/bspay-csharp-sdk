@@ -68,10 +68,6 @@ namespace BasePayDemo
             extendInfoMap.Add("page_num", "1");
             // 交易状态
             extendInfoMap.Add("trans_stat", "I");
-            // 排序字段
-            extendInfoMap.Add("sort_column", "10");
-            // 排序顺序
-            extendInfoMap.Add("sort_order", "DESC");
             return extendInfoMap;
         }
 

@@ -80,9 +80,9 @@ namespace BasePaySdk.Request
          */
         private string estateLease;
         /**
-         * 交易订单信息jsonObject格式，订单信息（乐企联用，AT联用模式必填）
+         * 交易订单信息jsonArray格式，订单信息（乐企联用，AT联用模式必填）
          */
-        private string orderInfo;
+        private string orderInfos;
 
         public override string getFunctionCode() {
             return FunctionCodeEnum.V2_INVOICE_OPEN;
@@ -91,7 +91,7 @@ namespace BasePaySdk.Request
         public V2InvoiceOpenRequest() {
         }
 
-        public V2InvoiceOpenRequest(string reqSeqId, string reqDate, string huifuId, string extMerId, string ivcModeCode, string channelId, string ivcType, string openType, string buyerName, string orderAmt, string redApplyReason, string redApplySource, string oriIvcCode, string oriIvcNumber, string goodsInfos, string estateSales, string estateLease, string orderInfo) {
+        public V2InvoiceOpenRequest(string reqSeqId, string reqDate, string huifuId, string extMerId, string ivcModeCode, string channelId, string ivcType, string openType, string buyerName, string orderAmt, string redApplyReason, string redApplySource, string oriIvcCode, string oriIvcNumber, string goodsInfos, string estateSales, string estateLease, string orderInfos) {
             this.reqSeqId = reqSeqId;
             this.reqDate = reqDate;
             this.huifuId = huifuId;
@@ -109,7 +109,7 @@ namespace BasePaySdk.Request
             this.goodsInfos = goodsInfos;
             this.estateSales = estateSales;
             this.estateLease = estateLease;
-            this.orderInfo = orderInfo;
+            this.orderInfos = orderInfos;
         }
 
         public string getReqSeqId() {
@@ -248,12 +248,12 @@ namespace BasePaySdk.Request
             this.estateLease = estateLease;
         }
 
-        public string getOrderInfo() {
-            return orderInfo;
+        public string getOrderInfos() {
+            return orderInfos;
         }
 
-        public void setOrderInfo(string orderInfo) {
-            this.orderInfo = orderInfo;
+        public void setOrderInfos(string orderInfos) {
+            this.orderInfos = orderInfos;
         }
 
 

@@ -33,11 +33,11 @@ namespace BasePayDemo
             // 直属渠道号该商户进件完成后归属的渠道商huifu_id； ；&lt;br/&gt;sys_id主体为渠道商时填写； &lt;br/&gt;sys_id主体为总部商户时选填；&lt;br/&gt; &lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000123123123&lt;/font&gt;
             request.setUpperHuifuId("6666000003080000");
             // 签约人jsonObject字符串；agreement_info中选择电子签约时必填；个人商户填本人信息。
-            // request.setSignUserInfo(getE25f19c18b06458a84e90c767340aae5());
+            // request.setSignUserInfo(get792e02d658c341b1Bcc728f4b014d0a3());
             // 线上业务类型编码基本信息入驻接口中scene_type&#x3D;ONLINE/ALL时必填；&lt;br/&gt;开通以下业务快捷、网银、余额支付Pro版、银行大额转账、分账比例&gt;30%、代扣需要提供补充材料，参见[线上业务类型编码及补充材料说明](https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/api/prod/download_file/kyc/KYC-%E7%BA%BF%E4%B8%8A%E4%B8%9A%E5%8A%A1%E7%B1%BB%E5%9E%8B%E7%BC%96%E7%A0%81%E5%8F%8A%E8%A1%A5%E5%85%85%E6%9D%90%E6%96%99%E8%AF%B4%E6%98%8E.xlsx)；材料通过[图片上传接口](https://paas.huifu.com/open/doc/api/#/shgl/shjj/api_shjj_shtpsc)上传&lt;font color&#x3D;&quot;green&quot;&gt;示例值：H7999AL&lt;/font&gt;
             // request.setOnlineBusiType("test");
             // *协议信息实体*jsonObject字符串；[签约协议材料说明](https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/api/prod/download_file/kyc/KYC-%E5%95%86%E6%88%B7%E5%90%88%E5%90%8C%E7%AD%BE%E7%BA%A6%E8%A7%84%E5%88%99.xlsx) &lt;br/&gt;若未签署过协议的情况下，调用该接口时必填；&lt;br/&gt;若已签署过纸质或电子协议下，调用该接口时必填，且只可以选择纸质或电子协议；&lt;br/&gt;若已签署过挂网协议下，调用该接口时，选填。
-            request.setAgreementInfo(getE32c4eeb800f4ce5Bf800cd4c6c521eb());
+            request.setAgreementInfo(get604bc7f2F78e4603Bc6dB2ee4d7ac970());
             // 代扣场景withhold_flag开通需填写 1:权益投流(订阅),2:非权益投流(订阅),3:保险缴纳,4:道路通行费(ETC),5:公共事业(水电煤)缴费,6:物业缴费
             // request.setWithholdPayScene("test");
 
@@ -83,37 +83,37 @@ namespace BasePayDemo
             // 交易手续费外扣时的账户类型
             extendInfoMap.Add("out_fee_acct_type", "");
             // 支付宝配置对象
-            extendInfoMap.Add("ali_conf_list", get7d58859aFb1546d38b522646bce55694());
+            extendInfoMap.Add("ali_conf_list", getF194b40d041f4e43Bd9c95200cc06a8c());
             // 支付宝直连配置对象
-            // extendInfoMap.Add("ali_zl_conf", get15c990fc1d864ebd92204b971abb3149());
+            // extendInfoMap.Add("ali_zl_conf", getA9bd037c8dba4090AfdeDb2f7938eb51());
             // 开通支付宝预授权
             extendInfoMap.Add("alipay_pre_auth_flag", "N");
             // 微信配置对象
-            extendInfoMap.Add("wx_conf_list", get47795907D32b47e08decBdad10841caa());
+            extendInfoMap.Add("wx_conf_list", getA551fff8B61b402d8adeCce7e47e444a());
             // 微信直连配置对象
-            // extendInfoMap.Add("wx_zl_conf", get327bb7c4B12d4fd9Aac51ea40b5bcc98());
+            // extendInfoMap.Add("wx_zl_conf", getA3184e615866409f91645054a2a68fc8());
             // 开通微信预授权
             extendInfoMap.Add("wechatpay_pre_auth_flag", "N");
             // 银联二维码配置
-            extendInfoMap.Add("union_conf_list", get0af3ed153890478d8f5e126e6fc76397());
+            extendInfoMap.Add("union_conf_list", getB50ba57d5e7945a5B0592c642f7bb1e3());
             // 银行卡业务配置
-            extendInfoMap.Add("bank_card_conf", get9fee701f47964a699fb09cc6151a9f97());
+            extendInfoMap.Add("bank_card_conf", get68e9f1ccE3374b7eBd5a8229edd3d181());
             // 线上费率配置
-            // extendInfoMap.Add("online_fee_conf_list", get37497f486a6b4ed1B0e60f614e7ef809());
+            // extendInfoMap.Add("online_fee_conf_list", getB3cd0eadEc1f4d8391205861c529f2da());
             // 线上手续费承担方配置
-            // extendInfoMap.Add("online_pay_fee_conf_list", get1c13d1c50e5c4d9aA058Bb738b883d02());
+            // extendInfoMap.Add("online_pay_fee_conf_list", getD42777f6C9254f8692e13d940a2aa11e());
             // 运营媒介
-            // extendInfoMap.Add("online_media_info_list", get89cf7183C33d4071A8b18a0ff1f05566());
+            // extendInfoMap.Add("online_media_info_list", get3a62767cD2f24063A55e10e5fd57e794());
             // *余额支付配置*
-            extendInfoMap.Add("balance_pay_config", get910daf8775be49bbA817Dfbcd564d7eb());
+            extendInfoMap.Add("balance_pay_config", get2326b646134d4061A749F9a1241bf278());
             // 全域资金管理配置(华通银行)
-            // extendInfoMap.Add("out_order_funds_config", get9cfc23f2044e406c9d83601254af472e());
+            // extendInfoMap.Add("out_order_funds_config", get1f56afd652964efc851075cd72ea8fbb());
             // 补贴支付
-            extendInfoMap.Add("combine_pay_config", get75ddd726C4334a82A8a61491810d275d());
+            extendInfoMap.Add("combine_pay_config", get6a660599Fab149719307Bbd4d9281951());
             // 花呗分期费率配置
-            extendInfoMap.Add("hb_fq_fee_config", getB6a95fe3130945af970287625fdbdd9a());
+            extendInfoMap.Add("hb_fq_fee_config", get9a9e51e59b4f40b790353ac32f030fcb());
             // 分账配置信息
-            // extendInfoMap.Add("split_conf_info", getD4b26c6371c64105B64629590248a455());
+            // extendInfoMap.Add("split_conf_info", get1102ec78797a4de8Beb6193e2538034a());
             // 延迟入账开关
             extendInfoMap.Add("delay_flag", "Y");
             // 商户开通强制延迟标记
@@ -121,7 +121,7 @@ namespace BasePayDemo
             // 使用上级微信、支付宝商户号发起交易
             // extendInfoMap.Add("use_chains_flag", "");
             // *补充文件信息*
-            // extendInfoMap.Add("extended_material_list", get93eea63e2a1b4b4d93f585e93f5551c4());
+            // extendInfoMap.Add("extended_material_list", get5a77708c59d24697Ab928b45de37585e());
             // 开户费用值(元)
             // extendInfoMap.Add("enter_fee", "");
             // 开户费用类型
@@ -139,35 +139,35 @@ namespace BasePayDemo
             // 交易异步应答地址
             extendInfoMap.Add("recon_resp_addr", "http://callback.example.com/sspm/testVirgo");
             // 银联线上收银台
-            // extendInfoMap.Add("uni_app_payment_config", get09dfb00816924c02A89b84c38187dc12());
+            // extendInfoMap.Add("uni_app_payment_config", getC80a9a8bF81a45748aec2704a4d9fc6b());
             // 资金归集开通标记
             // extendInfoMap.Add("fund_collection_flag", "");
             // 代发配置
-            // extendInfoMap.Add("surrogate_config_list", getBea353f9B63248a3Bf6fE47377f04719());
+            // extendInfoMap.Add("surrogate_config_list", get536cbea645164f7184efA650f9307d87());
             // 大额支付配置
-            // extendInfoMap.Add("large_amt_pay_config", getAfeb06c064564cc98d8d79b347a8c14f());
+            // extendInfoMap.Add("large_amt_pay_config", getDaa3839eBe0e46b4B21638a6c9547ebd());
             // 统一收银台开关
             // extendInfoMap.Add("half_pay_host_flag", "");
             // 代发复核配置
-            // extendInfoMap.Add("agent_recheck_config", getCb53226cDca44ebbAe7dE756e1debed2());
+            // extendInfoMap.Add("agent_recheck_config", get10c8c47f05b74624895570778181b2b7());
             // 商户开通网银充值开关
             // extendInfoMap.Add("online_recharge_flag", "");
             // 是否开通垫资退款
             // extendInfoMap.Add("refund_mend_open_flag", "");
             // 捷行付配置
-            extendInfoMap.Add("jxf_conf_info", getD674aec115c143c9B71083a74f147d46());
+            extendInfoMap.Add("jxf_conf_info", get1fee1440A59b480e8d38814ab6c803ad());
             // 合单支付配置信息
-            // extendInfoMap.Add("merge_pay_config_info", get22097dc379e7400895eeC9034f1458da());
+            // extendInfoMap.Add("merge_pay_config_info", get3938447437a04efaA90e939ba89afeef());
             // 是否开通账单支付
             // extendInfoMap.Add("bill_payment_flag", "");
             // 交易应答返回推送系统号
             // extendInfoMap.Add("recon_resp_sys_id", "");
             // 抖音配置对象
-            // extendInfoMap.Add("dy_conf_list", get238cd6c60f394f1d838f553192f55a9b());
+            // extendInfoMap.Add("dy_conf_list", get74d949849ceb4f5c9c2fD9a0bc88a3ec());
             return extendInfoMap;
         }
 
-        private static string getE25f19c18b06458a84e90c767340aae5() {
+        private static string get792e02d658c341b1Bcc728f4b014d0a3() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 签约人类型
             // obj.Add("type", "test");
@@ -182,7 +182,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get9fb8fb989c364d889ae24185bbdf9e68() {
+        private static string getC38d086a63a1489a883c05880c9dad95() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 联系人身份证号码
             // obj.Add("id_card_number", "test");
@@ -193,7 +193,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getE73531c4Fb144dedA0671c46a5b0f489() {
+        private static string get8c44e8aa67614e4083f62d241248f1c2() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 证件持有人类型
             // obj.Add("legal_type", "");
@@ -218,7 +218,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get7854d56f2cf744bbAb80412402e2fdd6() {
+        private static string getFa3051efF0844c4e984688b7c3e89bfd() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 是否金融机构
             // obj.Add("finance_institution_flag", "");
@@ -231,20 +231,20 @@ namespace BasePayDemo
             // 特殊行业id
             // obj.Add("special_category_id", "");
             // 联系人信息对象
-            // obj.Add("contact_person_info", get9fb8fb989c364d889ae24185bbdf9e68());
+            // obj.Add("contact_person_info", getC38d086a63a1489a883c05880c9dad95());
             // 法人身份信息
-            // obj.Add("legal_person_info", getE73531c4Fb144dedA0671c46a5b0f489());
+            // obj.Add("legal_person_info", get8c44e8aa67614e4083f62d241248f1c2());
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get7d58859aFb1546d38b522646bce55694() {
+        private static string getF194b40d041f4e43Bd9c95200cc06a8c() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 支付场景
             obj.Add("pay_scene", "1");
             // 手续费（%）
             obj.Add("fee_rate", "0.38");
             // 实名认证信息is_check_real_name&#x3D;Y时需要填写；jsonObject字符串 &lt;br/&gt;若请求支付宝入驻成功，但实名申请失败需要调用单独的实名接口重新发起实名。
-            // obj.Add("al_real_name_info", get7854d56f2cf744bbAb80412402e2fdd6());
+            // obj.Add("al_real_name_info", getFa3051efF0844c4e984688b7c3e89bfd());
             // 子渠道号
             obj.Add("pay_channel_id", "JQF00001");
             // 最低收取手续费（元）
@@ -258,7 +258,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get57a370c877a74d22899b9d388a709008() {
+        private static string get1649c0429af04f7a8d2b128c1e1af6c5() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             // obj.Add("file_type", "test");
@@ -269,7 +269,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get15c990fc1d864ebd92204b971abb3149() {
+        private static string getA9bd037c8dba4090AfdeDb2f7938eb51() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 申请类型
             // obj.Add("apply_type", "test");
@@ -278,7 +278,7 @@ namespace BasePayDemo
             // 服务费率仅支持渠道商。平台商户调用不支持该字段服务费率（%），0.38~3之间，精确到0.01。&lt;font color&#x3D;&quot;green&quot;&gt;示例值：0.06&lt;/font&gt;
             // obj.Add("fee_rate", "test");
             // 文件列表
-            // obj.Add("file_list", get57a370c877a74d22899b9d388a709008());
+            // obj.Add("file_list", get1649c0429af04f7a8d2b128c1e1af6c5());
             // 联系人姓名
             // obj.Add("contact_name", "");
             // 联系人手机号
@@ -298,7 +298,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getFcc7c2355a504da9B97bDa7aee6e60e6() {
+        private static string get3cf779203c284121A016463654b351b4() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 联系人姓名联系人类型contact_type&#x3D;SUPER时必填。示例值：张三
             // obj.Add("name", "test");
@@ -327,14 +327,14 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get47795907D32b47e08decBdad10841caa() {
+        private static string getA551fff8B61b402d8adeCce7e47e444a() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 支付场景
             obj.Add("pay_scene", "1");
             // 手续费（%）
             obj.Add("fee_rate", "0.38");
             // 实名认证信息实名时需要填写 jsonObject字符串 若请求微信入驻成功，但实名申请失败需要调用单独的实名接口重新发起实名。
-            // obj.Add("wx_real_name_info", getFcc7c2355a504da9B97bDa7aee6e60e6());
+            // obj.Add("wx_real_name_info", get3cf779203c284121A016463654b351b4());
             // *商户经营类目*
             obj.Add("mcc", "111");
             // 费率规则号
@@ -350,7 +350,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get714bb3a58b494d96Ba16D39367fff45a() {
+        private static string getEc04a4634dcd45ec8d4a72018d2ebf3a() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             // obj.Add("file_type", "test");
@@ -359,7 +359,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get9c8d917eBd024f45813498f5318558b2() {
+        private static string get1c37f0a920ab433aA86799e24f21c9ad() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 联系人类型
             // obj.Add("contact_type", "test");
@@ -374,7 +374,7 @@ namespace BasePayDemo
             // 联系人电子邮箱
             // obj.Add("contact_email", "test");
             // 联系人资料联系人类型为经办人时必填F28-联系人身份证国徽面   F29-联系人身份证人像面F227-微信业务办理授权函&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：&lt;/font&gt;
-            // obj.Add("contact_file_list", get714bb3a58b494d96Ba16D39367fff45a());
+            // obj.Add("contact_file_list", getEc04a4634dcd45ec8d4a72018d2ebf3a());
             // 证件有效期类型
             // obj.Add("contact_cert_validity_type", "test");
             // 证件有效期开始日期
@@ -384,7 +384,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get5225bfcf4e2a49998395Eab45146d02e() {
+        private static string get36b0dc012e2d4c0f919483ff2cc9ce5e() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             // obj.Add("file_type", "test");
@@ -395,7 +395,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get5357b7940cfb45e18cadE946a4d2af8f() {
+        private static string get146d11e071fb40199ff3Cc075138ccde() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 证件类型
             // obj.Add("ubo_cert_type", "test");
@@ -410,7 +410,7 @@ namespace BasePayDemo
             // 证件有效期开始日期
             // obj.Add("ubo_cert_begin_date", "test");
             // 文件列表
-            // obj.Add("ubo_file_list", get5225bfcf4e2a49998395Eab45146d02e());
+            // obj.Add("ubo_file_list", get36b0dc012e2d4c0f919483ff2cc9ce5e());
             // 证件有效期截止日期
             // obj.Add("ubo_cert_end_date", "");
 
@@ -418,16 +418,16 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get4383c4bb2563408a9da866c234f99b39() {
+        private static string getFd27ab6cB06942ff82aaF9bb53102b14() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 经营者/法人是否为受益人
             // obj.Add("ubo_type", "test");
             // 受益人信息列表jsonArray格式,当ubo_type为Y时可不填
-            // obj.Add("ubo_info_list", get5357b7940cfb45e18cadE946a4d2af8f());
+            // obj.Add("ubo_info_list", get146d11e071fb40199ff3Cc075138ccde());
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get5529b8ba872b45a7B3c6D47d0cf3eaaf() {
+        private static string get3e36844d55c0483e8029A78cf9ac4b19() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             // obj.Add("file_type", "test");
@@ -436,7 +436,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getF5d5083f8a0340c1B1815a18e2a224dc() {
+        private static string getD787260d58fd460cA587E75d13b91be4() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             // obj.Add("file_type", "test");
@@ -445,7 +445,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static object getFccb8b67325c4a298ebfA23ce2cbdc2d() {
+        private static object get0c8404c4Ad7a4f0bA4faBdba7de3b0f4() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 经营场景类型
             // obj.Add("sales_scenes_type", "test");
@@ -474,9 +474,9 @@ namespace BasePayDemo
             // 商家企业微信CorpID开通企业微信场景时填入；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：xxxxx&lt;/font&gt;
             // obj.Add("sub_corp_id", "test");
             // 文件列表
-            // obj.Add("sales_scenes_file_list", getF5d5083f8a0340c1B1815a18e2a224dc());
+            // obj.Add("sales_scenes_file_list", getD787260d58fd460cA587E75d13b91be4());
             // 文件列表
-            // obj.Add("fee_rate_file_list", get5529b8ba872b45a7B3c6D47d0cf3eaaf());
+            // obj.Add("fee_rate_file_list", get3e36844d55c0483e8029A78cf9ac4b19());
             // 门店名称
             // obj.Add("biz_store_name", "");
             // 门店省市编码
@@ -486,7 +486,7 @@ namespace BasePayDemo
 
             return obj;
         }
-        private static string getD3626949852b49cdAfd770bbba2d946b() {
+        private static string get22a4c222B8c1486eAcdb94ce5127423a() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             // obj.Add("file_type", "test");
@@ -497,7 +497,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static object getBb60bbed1abd42d38d096b6de9788f70() {
+        private static object getF8afc3aa00d243a397c36cc0c46e6f5f() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 登记证书类型
             // obj.Add("cert_type", "test");
@@ -514,13 +514,13 @@ namespace BasePayDemo
             // 证书有效期开始日期
             // obj.Add("cert_begin_date", "test");
             // 文件列表
-            // obj.Add("cert_file_list", getD3626949852b49cdAfd770bbba2d946b());
+            // obj.Add("cert_file_list", get22a4c222B8c1486eAcdb94ce5127423a());
             // 证书有效期截止日期
             // obj.Add("cert_end_date", "");
 
             return obj;
         }
-        private static string getB06d7463567b4c56AcfdF9f3ea5c0a19() {
+        private static string getE9380b0eFd69443fA7f3B4de17f0d36b() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 账户类型
             // obj.Add("card_type", "test");
@@ -541,7 +541,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static object getEa36dba15d384c329c9d2cd9f7f3b4d5() {
+        private static object getC7264b23F27c4067B91fD9341685b5ea() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 申请服务
             // obj.Add("service_code", "test");
@@ -556,7 +556,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return objList;
         }
-        private static string getDb37f24215e74359Ac5e5e3ec86b8695() {
+        private static string getEd070c440bda4e93994fCa5590516894() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 文件类型
             // obj.Add("file_type", "test");
@@ -567,32 +567,32 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get327bb7c4B12d4fd9Aac51ea40b5bcc98() {
+        private static string getA3184e615866409f91645054a2a68fc8() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 微信子商户号微信支付分配的子商户号；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：1632157057&lt;/font&gt;
             // obj.Add("sub_mch_id", "test");
             // 联系人信息jsonObject字符串,新增时必填
-            // obj.Add("contact_info", get9c8d917eBd024f45813498f5318558b2());
+            // obj.Add("contact_info", get1c37f0a920ab433aA86799e24f21c9ad());
             // 最终受益人信息jsonObject字符串，商户类型为企业时，微信侧必填。（如果基本信息里有的话，可以不传取 huifu_id 对应的信息）。新增时填入
-            // obj.Add("ubo_info", get4383c4bb2563408a9da866c234f99b39());
+            // obj.Add("ubo_info", getFd27ab6cB06942ff82aaF9bb53102b14());
             // 经营场景jsonObject字符串，新增时填入
-            // obj.Add("sales_info", getFccb8b67325c4a298ebfA23ce2cbdc2d());
+            // obj.Add("sales_info", get0c8404c4Ad7a4f0bA4faBdba7de3b0f4());
             // 特殊主体登记证书jsonObject字符串，商户营业执照类型为政府机关/事业单位/其他组织时，传入相应信息。新增时需填入
-            // obj.Add("certificate_info", getBb60bbed1abd42d38d096b6de9788f70());
+            // obj.Add("certificate_info", getF8afc3aa00d243a397c36cc0c46e6f5f());
             // 银行账户信息jsonObject字符串，该字段不填时，取商户在汇付系统录入的结算账号信息。新增或修改时填入，修改时必填
-            // obj.Add("wx_card_info", getB06d7463567b4c56AcfdF9f3ea5c0a19());
+            // obj.Add("wx_card_info", getE9380b0eFd69443fA7f3B4de17f0d36b());
             // 配置集合对指定的sub_mch_id做配置
-            // obj.Add("wx_zl_pay_conf_list", getEa36dba15d384c329c9d2cd9f7f3b4d5());
+            // obj.Add("wx_zl_pay_conf_list", getC7264b23F27c4067B91fD9341685b5ea());
             // 操作类型ADD-新增， UPDATE-修改， 默认新增；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：ADD&lt;/font&gt;
             // obj.Add("operate_type", "test");
             // 补充说明信息
             // obj.Add("business_addition_msg", "");
             // 补充说明文件列表
-            // obj.Add("addition_file_list", getDb37f24215e74359Ac5e5e3ec86b8695());
+            // obj.Add("addition_file_list", getEd070c440bda4e93994fCa5590516894());
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get0af3ed153890478d8f5e126e6fc76397() {
+        private static string getB50ba57d5e7945a5B0592c642f7bb1e3() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 借记卡手续费（%）
             // obj.Add("debit_fee_rate", "test");
@@ -609,7 +609,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get9fee701f47964a699fb09cc6151a9f97() {
+        private static string get68e9f1ccE3374b7eBd5a8229edd3d181() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 借记卡手续费（%）
             obj.Add("debit_fee_rate", "0.38");
@@ -632,7 +632,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get37497f486a6b4ed1B0e60f614e7ef809() {
+        private static string getB3cd0eadEc1f4d8391205861c529f2da() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 业务类型
             // obj.Add("fee_type", "test");
@@ -659,7 +659,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get1c13d1c50e5c4d9aA058Bb738b883d02() {
+        private static string getD42777f6C9254f8692e13d940a2aa11e() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 业务类型
             // obj.Add("pay_type", "");
@@ -674,7 +674,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get89cf7183C33d4071A8b18a0ff1f05566() {
+        private static string get3a62767cD2f24063A55e10e5fd57e794() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // *运营媒介类型*
             // obj.Add("media_type", "test");
@@ -713,7 +713,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get475a69db90b0457eBec7Bb34e666d973() {
+        private static string getF56a1f6401f944feA51899282bc65ae8() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // *业务模式说明*请详细说明商户的业务模式，包括不限于（业务参与方、各方的权利及义务关系等）。最大500个汉字，仅Pro版时必填&lt;br/&gt;&lt;font color&#x3D;&quot;green&quot;&gt;示例值：商户向企业采购产品，并将其展示在其电商平台上，用户注册后购买其产品，产品主要有家电、服饰、鞋帽等，用户购买产品的资金作为商户所得，商户根据订单情况进行物流配送。&lt;/font&gt;
             // obj.Add("busi_instruction", "test");
@@ -724,12 +724,12 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get910daf8775be49bbA817Dfbcd564d7eb() {
+        private static string get2326b646134d4061A749F9a1241bf278() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // *业务模式*
             // obj.Add("balance_model", "test");
             // 业务情况说明
-            // obj.Add("description_info", get475a69db90b0457eBec7Bb34e666d973());
+            // obj.Add("description_info", getF56a1f6401f944feA51899282bc65ae8());
             // 手续费(%)
             obj.Add("fee_rate", "2");
             // 手续费（固定/元）
@@ -747,7 +747,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get4ba720bf7b0d4e5d91d0F650fc2d20ff() {
+        private static string get798e72ddB27d42cb80b7Cd7086bf68bd() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 支行联行号card_type为0时必填，参考：[银行支行编码](https://paas.huifu.com/open/doc/api/#/csfl/api_csfl_yhzhbm)；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：102290026507&lt;/font&gt;
             // obj.Add("branch_code", "test");
@@ -782,7 +782,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get61ce13168d314067B21c43d5d8f0508f() {
+        private static string getCa4bca73Cc9b459180b73f6201e270f5() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 开户手续费(元)
             // obj.Add("fee_fix_amt", "test");
@@ -793,7 +793,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get9cfc23f2044e406c9d83601254af472e() {
+        private static string get1f56afd652964efc851075cd72ea8fbb() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 自动入账开关
             // obj.Add("out_order_auto_acct_flag", "test");
@@ -810,15 +810,15 @@ namespace BasePayDemo
             // 交易手续费外扣汇付ID
             // obj.Add("out_fee_huifuid", "");
             // 全域资金开户银行卡信息
-            // obj.Add("out_order_acct_card", get4ba720bf7b0d4e5d91d0F650fc2d20ff());
+            // obj.Add("out_order_acct_card", get798e72ddB27d42cb80b7Cd7086bf68bd());
             // 全域资金开户手续费
-            // obj.Add("out_order_acct_open_fees", get61ce13168d314067B21c43d5d8f0508f());
+            // obj.Add("out_order_acct_open_fees", getCa4bca73Cc9b459180b73f6201e270f5());
             // 全域支付业务模式
             // obj.Add("business_model", "");
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get75ddd726C4334a82A8a61491810d275d() {
+        private static string get6a660599Fab149719307Bbd4d9281951() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 是否交易手续费外扣
             // obj.Add("out_fee_flag", "test");
@@ -833,7 +833,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getB6a95fe3130945af970287625fdbdd9a() {
+        private static string get9a9e51e59b4f40b790353ac32f030fcb() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 花呗收单分期3期（%）分期费率不为空时，收单费率必填，大于0，保留2位小数，不小于渠道商成本；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：1.0&lt;/font&gt;代表费率为1.00%
             obj.Add("acq_three_period", "1.30");
@@ -858,7 +858,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getB3af0c835c44455d9efd71ebf50b0e6d() {
+        private static string getCffe8afeB4e84edeA2523bdfce488036() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 分账比例
             // obj.Add("fee_rate", "test");
@@ -869,7 +869,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get9ada8d46Ab9546beB369Ae86269c22d9() {
+        private static string getC3016bdbB9e24deb9228Db7a57788625() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // *业务模式说明*
             // obj.Add("busi_instruction", "test");
@@ -880,7 +880,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getD4b26c6371c64105B64629590248a455() {
+        private static string get1102ec78797a4de8Beb6193e2538034a() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 分账开关
             // obj.Add("div_flag", "test");
@@ -891,7 +891,7 @@ namespace BasePayDemo
             // 分账模式
             // obj.Add("scene", "test");
             // 分账明细
-            // obj.Add("acct_split_bunch_list", getB3af0c835c44455d9efd71ebf50b0e6d());
+            // obj.Add("acct_split_bunch_list", getCffe8afeB4e84edeA2523bdfce488036());
             // 生效类型
             // obj.Add("start_type", "");
             // 手续费外扣开关
@@ -905,11 +905,11 @@ namespace BasePayDemo
             // 固定手续费
             // obj.Add("per_amt", "");
             // 业务情况说明
-            // obj.Add("split_ext_info", get9ada8d46Ab9546beB369Ae86269c22d9());
+            // obj.Add("split_ext_info", getC3016bdbB9e24deb9228Db7a57788625());
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get93eea63e2a1b4b4d93f585e93f5551c4() {
+        private static string get5a77708c59d24697Ab928b45de37585e() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // *文件id*
             // obj.Add("file_id", "test");
@@ -920,7 +920,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string getE32c4eeb800f4ce5Bf800cd4c6c521eb() {
+        private static string get604bc7f2F78e4603Bc6dB2ee4d7ac970() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // *协议类型*
             obj.Add("agreement_type", "0");
@@ -937,7 +937,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get09dfb00816924c02A89b84c38187dc12() {
+        private static string getC80a9a8bF81a45748aec2704a4d9fc6b() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 借记手续费（%）借记卡费率与贷记卡费率不能同时为空;保留2位小数，最大值100.00，最小值0.00；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：0.02&lt;/font&gt;
             // obj.Add("debit_fee_rate", "test");
@@ -956,7 +956,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getBea353f9B63248a3Bf6fE47377f04719() {
+        private static string get536cbea645164f7184efA650f9307d87() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 代发业务类型
             // obj.Add("surrogate_type", "test");
@@ -983,7 +983,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get8afe8fe3Bc4c49c1A95eEe79d6f803da() {
+        private static string get068f9dc4D5434091Bc8b60db40165efa() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 大额支付业务模式
             // obj.Add("business_model", "test");
@@ -1006,10 +1006,10 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string getAfeb06c064564cc98d8d79b347a8c14f() {
+        private static string getDaa3839eBe0e46b4B21638a6c9547ebd() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 大额支付配置列表
-            // obj.Add("large_amt_pay_config_info_list", get8afe8fe3Bc4c49c1A95eEe79d6f803da());
+            // obj.Add("large_amt_pay_config_info_list", get068f9dc4D5434091Bc8b60db40165efa());
             // 交易手续费外扣huifuId交易手续费外扣时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
             // obj.Add("out_fee_huifu_id", "test");
             // 交易手续费外扣账户号交易手续费外扣时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：F00598602&lt;/font&gt;
@@ -1021,7 +1021,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getCb53226cDca44ebbAe7dE756e1debed2() {
+        private static string get10c8c47f05b74624895570778181b2b7() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 代发复核开关
             // obj.Add("agent_recheck_flag", "");
@@ -1032,82 +1032,121 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string getEef1d490F57a4f67A0f3B6543371815d() {
+        private static object getCf7c2f193ca34496B745984ac4368396() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 操作人姓名银行名称非平安银行时，需填写；示例：张三
-            obj.Add("user_name", "张三");
+            // obj.Add("user_name", "test");
             // 操作人手机号银行名称非平安银行时，需填写；示例：13333333333
-            obj.Add("operator_phone", "13800138000");
+            // obj.Add("operator_phone", "test");
             // 付款方账号
-            obj.Add("acct_no", "6222021001000000001");
+            // obj.Add("acct_no", "test");
             // 付款方账户名称
-            obj.Add("acct_name", "测试商户名称");
+            // obj.Add("acct_name", "test");
             // 开户行联行号
-            obj.Add("bank_branch_code", "102100099996");
+            // obj.Add("bank_branch_code", "test");
             // 开户行行名
-            obj.Add("bank_branch_name", "中国工商银行北京分行");
+            // obj.Add("bank_branch_name", "test");
             // 签约申请生效日期银行名称非平安银行时，需填写；示例：20251219
-            obj.Add("sign_start_date", "20260801");
+            // obj.Add("sign_start_date", "test");
             // 签约申请失效日期银行名称非平安银行时，需填写；示例：20261219
-            obj.Add("sign_end_date", "20270801");
+            // obj.Add("sign_end_date", "test");
             // 机构编码
-            obj.Add("org_code", "ORG1234567890");
+            // obj.Add("org_code", "test");
             // 付款方账户类型
-            obj.Add("acct_type", "10");
+            // obj.Add("acct_type", "");
             // 附言
-            obj.Add("remark", "测试附言");
-
-            return JsonConvert.SerializeObject(obj);
-        }
-        private static object get3b43508e824b453d93de5c4912c3acae() {
-            Dictionary<string, object> obj = new Dictionary<string, object>();
-            // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
-            obj.Add("out_fee_huifuid", "6666000109488660");
-            // 捷行付手续费扣款账户类型捷行付手续费外扣时必填；01-基本户(默认)，05-充值户；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：01&lt;/font&gt;
-            obj.Add("out_fee_acct_type", "01");
-            // 虚拟卡开卡手续费（元）
-            obj.Add("open_card_fix_fee", "10.00");
-            // 虚拟卡额度发放手续费（%）
-            obj.Add("quota_issue_fee_rate", "1.00");
-            // 捷行付手续费内外扣标记
-            obj.Add("out_fee_flag", "1");
+            // obj.Add("remark", "");
 
             return obj;
         }
-        private static string getD674aec115c143c9B71083a74f147d46() {
+        private static object getE25baa49A6c4414f8e611565226b1a4a() {
+            Dictionary<string, object> obj = new Dictionary<string, object>();
+            // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
+            // obj.Add("out_fee_huifuid", "test");
+            // 捷行付手续费扣款账户类型捷行付手续费外扣时必填；01-基本户(默认)，05-充值户；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：01&lt;/font&gt;
+            // obj.Add("out_fee_acct_type", "test");
+            // 虚拟卡开卡手续费（元）
+            // obj.Add("open_card_fix_fee", "");
+            // 虚拟卡额度发放手续费（%）
+            // obj.Add("quota_issue_fee_rate", "");
+            // 捷行付手续费内外扣标记
+            // obj.Add("out_fee_flag", "");
+
+            return obj;
+        }
+        private static object getEdaa98e4774e4b859971Da9fc6332e32() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 账户类型
-            obj.Add("acct_type", "2");
+            // obj.Add("acct_type", "test");
             // 银行名称
-            obj.Add("bank_name", "PINGAN");
+            // obj.Add("bank_name", "test");
             // 银行账户信息当账户类型为银行账户时必填
-            obj.Add("jxf_bank_info", getEef1d490F57a4f67A0f3B6543371815d());
+            // obj.Add("jxf_bank_info", getCf7c2f193ca34496B745984ac4368396());
             // 付款确认请求URL付款确认标识为Y时，该字段必填
-            obj.Add("pay_confirm_req_url", "https://example.com/callback");
+            // obj.Add("pay_confirm_req_url", "test");
             // 手续费信息
-            obj.Add("jxf_fee_info", get3b43508e824b453d93de5c4912c3acae());
+            // obj.Add("jxf_fee_info", getE25baa49A6c4414f8e611565226b1a4a());
             // 付款确认标识
-            obj.Add("pay_confirm_flag", "N");
+            // obj.Add("pay_confirm_flag", "");
+
+            return obj;
+        }
+        private static object getB14ab932D35f4af08469238a685899a8() {
+            Dictionary<string, object> obj = new Dictionary<string, object>();
+            // 捷行付手续费外扣汇付ID捷行付设置手续费时必填；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：6666000108854952&lt;/font&gt;
+            // obj.Add("out_fee_huifuid", "test");
+            // 捷行付手续费扣款账户类型捷行付手续费外扣时必填；01-基本户(默认)，05-充值户；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：01&lt;/font&gt;
+            // obj.Add("out_fee_acct_type", "test");
+            // 虚拟卡开卡手续费（元）
+            // obj.Add("open_card_fix_fee", "");
+            // 虚拟卡额度发放手续费（%）
+            // obj.Add("quota_issue_fee_rate", "");
+            // 捷行付手续费内外扣标记
+            // obj.Add("out_fee_flag", "");
+
+            return obj;
+        }
+        private static object get1ff17935Ce124ea3A7f37b95e1223e5e() {
+            Dictionary<string, object> obj = new Dictionary<string, object>();
+            // 付款背景介绍
+            // obj.Add("payment_background", "test");
+            // 适用场景
+            // obj.Add("apply_scenes", "test");
+            // 微信企业码手续费信息
+            // obj.Add("jxf_fee_info", getB14ab932D35f4af08469238a685899a8());
+            // 微信商户号
+            // obj.Add("sub_mch_id", "");
+
+            return obj;
+        }
+        private static string get1fee1440A59b480e8d38814ab6c803ad() {
+            Dictionary<string, object> obj = new Dictionary<string, object>();
+            // 默认通道1-银行通道 2-微信企业码
+            // obj.Add("default_channel", "test");
+            // 银行模式配置银行模式专属配置
+            // obj.Add("jxf_bank_pay_info", getEdaa98e4774e4b859971Da9fc6332e32());
+            // 微信企业码模式配置微信企业码模式配置
+            // obj.Add("wx_ent_pay_info", get1ff17935Ce124ea3A7f37b95e1223e5e());
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static object get2424b59bFf3f443cB3bc8edd3432baca() {
+        private static object getEe0e1b2836e1499098736e7ed04647a9() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 合单支付模式
             // obj.Add("merge_pay_mode", "test");
 
             return obj;
         }
-        private static string get22097dc379e7400895eeC9034f1458da() {
+        private static string get3938447437a04efaA90e939ba89afeef() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 合单支付开关
             // obj.Add("merge_pay_flag", "test");
-            // 合单支付配置合单支付配置 （当合单支付开关为开时必填）
-            // obj.Add("merge_pay_config", get2424b59bFf3f443cB3bc8edd3432baca());
+            // 请求流水号合单支付配置 （当合单支付开关为开时必填）
+            // obj.Add("merge_pay_config", getEe0e1b2836e1499098736e7ed04647a9());
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get238cd6c60f394f1d838f553192f55a9b() {
+        private static string get74d949849ceb4f5c9c2fD9a0bc88a3ec() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 手续费（%）
             // obj.Add("fee_rate", "test");

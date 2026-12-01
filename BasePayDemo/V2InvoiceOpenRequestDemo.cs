@@ -53,13 +53,13 @@ namespace BasePayDemo
             // 原发票号码openType&#x3D;1时必填；参见[发票右上角](https://paas.huifu.com/open/doc/api/#/fp/api_fp_yanglitu.md)；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：20685767&lt;/font&gt;
             request.setOriIvcNumber("150000020026");
             // 开票商品信息
-            request.setGoodsInfos(getE39d35ceD1c946049c4a78abe4385b46());
+            request.setGoodsInfos(getD1fcc134C8d94816Abad0b9152862767());
             // 不动产销售特殊字段specialFlag为05时，必填；jsonArray格式
-            // request.setEstateSales(get3e2cef346688416b829072c10a9ceadd());
+            // request.setEstateSales(get6864982958ae4b9f8de2A59ec7b09685());
             // 不动产租赁特殊字段specialFlag为16时，必填；jsonArray格式
-            // request.setEstateLease(get47f6d2af90b840db984f379ab6303717());
-            // 交易订单信息jsonObject格式，订单信息（乐企联用，AT联用模式必填）
-            // request.setOrderInfo(get9f17cfb9260e4d8c9db3Ee08ada0cc13());
+            // request.setEstateLease(get81f5eb4e9af747d1B40fF827975f25d0());
+            // 交易订单信息jsonArray格式，订单信息（乐企联用，AT联用模式必填）
+            request.setOrderInfos(getAd75427321054450Bc9f8362ae4af648());
 
             // 设置非必填字段
             Dictionary<string, object> extendInfoMap = getExtendInfos();
@@ -113,7 +113,7 @@ namespace BasePayDemo
             // 红字信息表编号
             extendInfoMap.Add("red_info_number", "");
             // 开票人信息
-            extendInfoMap.Add("payer_info", getCa65c4309ca442c0A892037585b8e873());
+            extendInfoMap.Add("payer_info", getBec4c18aBfe34857909c87d0a0988559());
             // 开票结果异步通知地址
             extendInfoMap.Add("callback_url", "virgo://http://192.168.85.157:30031/sspm/testVirgo");
             // 强制开票标识
@@ -129,11 +129,11 @@ namespace BasePayDemo
             // 减按征税类型代码
             // extendInfoMap.Add("reduced_tax_type", "");
             // 二手车信息
-            // extendInfoMap.Add("used_car", get4095e83b0a9b46eeB3305641800925eb());
+            // extendInfoMap.Add("used_car", get201739ce59e840a795106380c090f6c0());
             return extendInfoMap;
         }
 
-        private static object get6e4b3c323c4d4fa6Ae98414ce70f646a() {
+        private static object get281ce70598b54c45A7ce515306928f19() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 加油站名称
             // obj.Add("station", "test");
@@ -144,7 +144,7 @@ namespace BasePayDemo
 
             return obj;
         }
-        private static string getE39d35ceD1c946049c4a78abe4385b46() {
+        private static string getD1fcc134C8d94816Abad0b9152862767() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 发票行性质
             obj.Add("ivc_nature", "0");
@@ -163,7 +163,7 @@ namespace BasePayDemo
             // 金额(元)
             obj.Add("trans_amt", "70.00");
             // 成品油信息乐企联用、AT乐企联用模式下成品油票种必传
-            // obj.Add("oil_info", get6e4b3c323c4d4fa6Ae98414ce70f646a());
+            // obj.Add("oil_info", get281ce70598b54c45A7ce515306928f19());
             // 规格型号
             obj.Add("goods_model", "");
             // 计量单位
@@ -185,7 +185,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string getCa65c4309ca442c0A892037585b8e873() {
+        private static string getBec4c18aBfe34857909c87d0a0988559() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 收款人
             obj.Add("payee", "收款人");
@@ -196,7 +196,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get3e2cef346688416b829072c10a9ceadd() {
+        private static string get6864982958ae4b9f8de2A59ec7b09685() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 不动产地址
             // obj.Add("addr", "test");
@@ -221,7 +221,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get47f6d2af90b840db984f379ab6303717() {
+        private static string get81f5eb4e9af747d1B40fF827975f25d0() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 不动产地址
             // obj.Add("addr", "test");
@@ -242,7 +242,7 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string getAbba899f2acf4386A7b6B14265184add() {
+        private static string getD628094c417c4194A739A4946734cdc6() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 支付方式
             // obj.Add("pay_way", "");
@@ -257,22 +257,24 @@ namespace BasePayDemo
             objList.Add(JToken.FromObject(obj));
             return JsonConvert.SerializeObject(objList);
         }
-        private static string get9f17cfb9260e4d8c9db3Ee08ada0cc13() {
+        private static string getAd75427321054450Bc9f8362ae4af648() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 交易订单号
-            // obj.Add("order_id", "test");
+            obj.Add("order_id", "002900TOP4A260519173506P786ac13683b000015");
             // 交易金额示例值：1.00 单位元，is_dg_trans &#x3D; N，必填
-            // obj.Add("amt", "test");
+            obj.Add("amt", "");
             // 支付方式jsonArray格式，支付信息明细，is_dg_trans&#x3D;N时必填
-            // obj.Add("pay_infos", getAbba899f2acf4386A7b6B14265184add());
+            obj.Add("pay_infos", getD628094c417c4194A739A4946734cdc6());
             // 交易订单日期
-            // obj.Add("order_date", "");
+            obj.Add("order_date", "20260701");
             // 是否斗拱交易
-            // obj.Add("is_dg_trans", "");
+            obj.Add("is_dg_trans", "");
 
-            return JsonConvert.SerializeObject(obj);
+            JArray objList = new JArray();
+            objList.Add(JToken.FromObject(obj));
+            return JsonConvert.SerializeObject(objList);
         }
-        private static string get3cec4f3f754c4e91Ae1e5c32d003cd8c() {
+        private static string get792913fb8f5642dc8126Be4c55572e61() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 车牌号码
             // obj.Add("plate_number", "");
@@ -289,7 +291,7 @@ namespace BasePayDemo
 
             return JsonConvert.SerializeObject(obj);
         }
-        private static string get4095e83b0a9b46eeB3305641800925eb() {
+        private static string get201739ce59e840a795106380c090f6c0() {
             Dictionary<string, object> obj = new Dictionary<string, object>();
             // 二手车销售统一发票正向开票标识
             // obj.Add("direction_type", "");
@@ -314,7 +316,7 @@ namespace BasePayDemo
             // 卖方电话/自然人电话
             // obj.Add("car_nature_ent_tell", "");
             // 车辆费基本信息集合
-            // obj.Add("car_base_list", get3cec4f3f754c4e91Ae1e5c32d003cd8c());
+            // obj.Add("car_base_list", get792913fb8f5642dc8126Be4c55572e61());
 
             return JsonConvert.SerializeObject(obj);
         }

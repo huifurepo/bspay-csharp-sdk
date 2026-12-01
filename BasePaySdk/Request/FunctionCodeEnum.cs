@@ -9,6 +9,10 @@ namespace BasePaySdk.Request
     public class FunctionCodeEnum
     {
         /**
+         * 支付宝分期前置营销接口
+         */
+        public const string V3_MARKETING_PRE_QUERY = "v3.marketing.pre.query";
+        /**
          * 开票商品修改
          */
         public const string V2_INVOICE_MANAGE_GOODS_MODIFY = "v2.invoice.manage.goods.modify";
@@ -983,7 +987,7 @@ namespace BasePaySdk.Request
          */
         public const string V2_MERCHANT_URL_FORWARD = "v2.merchant.url.forward";
         /**
-         * 商户微信支付宝ID查询
+         * 商户AT商户号查询
          */
         public const string V2_MERCHANT_BUSI_MERCODE_QUERY = "v2.merchant.busi.mercode.query";
         /**
